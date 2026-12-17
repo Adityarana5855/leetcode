@@ -29,6 +29,7 @@
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Adityarana5855/leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Adityarana5855/leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Adityarana5855/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Adityarana5855/leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/Adityarana5855/leetcode/tree/master/3886-sum-of-sortable-integers) |
 ## Dynamic Programming
 |  |
@@ -283,5 +284,6 @@
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Adityarana5855/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Adityarana5855/leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/Adityarana5855/leetcode/tree/master/3886-sum-of-sortable-integers) |
 <!---LeetCode Topics End-->
